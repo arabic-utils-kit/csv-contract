@@ -1,0 +1,4 @@
+order_id,order_date,amount,status,notes
+A-10,2026-03-06,24.00,pending,"باب, أزرق"
+A-11,2026-03-06,32.45,paid,"leave at reception"
+A-12,2026-03-07,6.50,paid,
