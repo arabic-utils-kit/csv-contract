@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "fields": [
+    {"name": "order_id", "type": "text"},
+    {"name": "order_date", "type": "date", "required": true},
+    {"name": "amount", "type": "decimal", "required": true, "minimum": "0"},
+    {"name": "status", "type": "text", "required": true, "enum": ["pending", "paid"]},
+    {"name": "notes", "type": "text"}
+  ],
+  "primary_key": ["order_id"]
+}
