@@ -1,0 +1,4 @@
+order_id,order_date,amount,status,notes
+A-10,2026-03-06,24.00,pending,"باب, أزرق"
+A-10,2026-03-06,32.45,paid,
+A-20,2026-02-30,-50,refunded,
